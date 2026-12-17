@@ -16,8 +16,9 @@
   const checkoutStatus = document.getElementById("checkout-status");
 
   const paypalContainer = document.getElementById("paypal-button-container");
-  const paypalSetupNotice = document.getElementById("paypal-setup-notice");
-  const simulateCheckoutBtn = document.getElementById("simulate-checkout-btn");
+  const reserveSpotBtn = document.getElementById("reserve-spot-btn");
+  const paymentHeading = document.getElementById("payment-heading");
+  const paymentSub = document.getElementById("payment-sub");
 
   const fields = {
     parentName: document.getElementById("reg-parent-name"),
@@ -49,8 +50,8 @@
     if (summaryPackName) summaryPackName.textContent = pkg.name;
     if (summaryPackRate) summaryPackRate.textContent = pkg.perSession;
     if (summaryPackTotal) summaryPackTotal.textContent = formatUSD(pkg.price);
-    if (simulateCheckoutBtn) {
-      simulateCheckoutBtn.textContent = `Test Registration Flow (${formatUSD(pkg.price)})`;
+    if (reserveSpotBtn) {
+      reserveSpotBtn.textContent = `Reserve Spot (${formatUSD(pkg.price)})`;
     }
   };
 
@@ -203,7 +204,7 @@
     receiptDetails.replaceChildren();
 
     const rows = [
-      ["Status", isDemo ? "Test Registration (PayPal Setup Mode)" : "Paid via PayPal"],
+      ["Status", isDemo ? "Registration Requested (Payment Pending)" : "Paid via PayPal"],
       ["Confirmation ID", transactionId],
       ["Training Package", `${registration.packageName} (${formatUSD(registration.amount)})`],
       ["Athlete", `${registration.athleteName} (Age ${registration.athleteAge})`],
@@ -275,9 +276,12 @@
 
   const initPayPalButtons = async () => {
     if (!isPayPalConfigured()) {
-      if (paypalSetupNotice) paypalSetupNotice.hidden = false;
+      if (reserveSpotBtn) reserveSpotBtn.hidden = false;
       return;
     }
+
+    if (paymentHeading) paymentHeading.textContent = "Pay with PayPal";
+    if (paymentSub) paymentSub.textContent = "Pay with PayPal, Venmo, or debit/credit card.";
 
     try {
       const paypal = await loadPayPalSdk();
@@ -372,11 +376,11 @@
     }
   };
 
-  simulateCheckoutBtn?.addEventListener("click", () => {
+  reserveSpotBtn?.addEventListener("click", () => {
     if (!validateForm()) return;
     const reg = getRegistrationData();
-    const mockId = `TEST-${Date.now().toString(36).toUpperCase()}`;
-    showConfirmation(reg, mockId, true);
+    const refId = `NGP-${Date.now().toString(36).toUpperCase()}`;
+    showConfirmation(reg, refId, true);
   });
 
   preselectPackageFromUrl();

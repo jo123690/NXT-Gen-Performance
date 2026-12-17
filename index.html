@@ -82,7 +82,7 @@
 
         <ul id="site-menu" class="site-menu" popover="auto">
           <li><a href="#programs">Programs</a></li>
-          <li><a href="#coaches">Coaches</a></li>
+          <li><a href="about.html">About</a></li>
           <li><a href="#pricing">Pricing</a></li>
           <li><a href="#faq">FAQ</a></li>
           <li><a href="#contact">Contact</a></li>
@@ -245,12 +245,7 @@
         </div>
 
         <div class="coach-cards-grid">
-          <button
-            type="button"
-            class="coach-card"
-            data-open-dialog="coach-modal-talon"
-            aria-haspopup="dialog"
-          >
+          <a class="coach-card" href="about.html#talon-engasser">
             <span class="coach-photo">
               <img
                 src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=700,h=820,fit=crop/Dqy5GxUSqqWaWDfm/54885571886_2beba1c002_o-PV1ugko3qXEo9gwW.JPEG"
@@ -269,14 +264,9 @@
               </span>
               <span class="coach-link-cue">View full profile &rarr;</span>
             </span>
-          </button>
+          </a>
 
-          <button
-            type="button"
-            class="coach-card"
-            data-open-dialog="coach-modal-ivan"
-            aria-haspopup="dialog"
-          >
+          <a class="coach-card" href="about.html#ivan-pusloskie">
             <span class="coach-photo">
               <img
                 src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=700,h=820,fit=crop/Dqy5GxUSqqWaWDfm/54884694192_d60ae8b668_o-pPnP334ykcVwLTRC.JPEG"
@@ -295,7 +285,7 @@
               </span>
               <span class="coach-link-cue">View full profile &rarr;</span>
             </span>
-          </button>
+          </a>
         </div>
 
         <div class="gallery-strip" aria-label="Training photos">
@@ -540,77 +530,6 @@
     </section>
   </main>
 
-  <!-- Coach Profile Dialogs -->
-  <dialog id="coach-modal-talon" class="coach-dialog" closedby="any" aria-labelledby="talon-dialog-title">
-    <div class="coach-dialog-inner">
-      <button type="button" class="dialog-close-btn" data-close-dialog aria-label="Close Talon Engasser profile">&times;</button>
-      <div class="coach-dialog-grid">
-        <div class="coach-dialog-photo">
-          <img
-            src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=800,h=960,fit=crop/Dqy5GxUSqqWaWDfm/54885571886_2beba1c002_o-PV1ugko3qXEo9gwW.JPEG"
-            alt="Coach Talon Engasser"
-            width="800"
-            height="960"
-            loading="lazy"
-          >
-        </div>
-        <div class="coach-dialog-body">
-          <p class="coach-tag">Co-Founder &middot; Division I Athlete</p>
-          <h2 id="talon-dialog-title">Talon Engasser</h2>
-          <p class="coach-dialog-school">Mercyhurst University &middot; Clarence High School Alum</p>
-          <p>
-            A former Clarence High School varsity standout now competing at the NCAA Division I level at Mercyhurst University, Talon co-founded NXT Gen Performance to bring college-level speed work, drill structure, and accountability to youth athletes back home in Clarence.
-          </p>
-          <h3>Coaching Focus</h3>
-          <ul class="check-list check-list-dark">
-            <li>Speed mechanics, acceleration, and explosive starts</li>
-            <li>Position-specific footwork and high-tempo reps</li>
-            <li>Building confidence and competing every play</li>
-          </ul>
-          <div class="coach-dialog-actions">
-            <a class="btn btn-primary" href="signup.html">Sign Up for Training</a>
-            <a class="btn btn-outline-light" href="mailto:talon@nxtgenperformance.com?subject=Training%20Inquiry">Email Coach Talon</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </dialog>
-
-  <dialog id="coach-modal-ivan" class="coach-dialog" closedby="any" aria-labelledby="ivan-dialog-title">
-    <div class="coach-dialog-inner">
-      <button type="button" class="dialog-close-btn" data-close-dialog aria-label="Close Ivan Pusloskie profile">&times;</button>
-      <div class="coach-dialog-grid">
-        <div class="coach-dialog-photo">
-          <img
-            src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=800,h=960,fit=crop/Dqy5GxUSqqWaWDfm/54884694192_d60ae8b668_o-pPnP334ykcVwLTRC.JPEG"
-            alt="Coach Ivan Pusloskie"
-            width="800"
-            height="960"
-            loading="lazy"
-          >
-        </div>
-        <div class="coach-dialog-body">
-          <p class="coach-tag">Co-Founder &middot; Division III Athlete</p>
-          <h2 id="ivan-dialog-title">Ivan Pusloskie</h2>
-          <p class="coach-dialog-school">St. John Fisher University &middot; Clarence High School Alum</p>
-          <p>
-            A former Clarence High School varsity athlete now playing college football at St. John Fisher University, Ivan co-founded NXT Gen Performance to help young Western New York players master the fundamentals, sharpen their football IQ, and enjoy the work it takes to get better.
-          </p>
-          <h3>Coaching Focus</h3>
-          <ul class="check-list check-list-dark">
-            <li>Rock-solid fundamentals and clean technique</li>
-            <li>Reading keys, spacing, and game-day football IQ</li>
-            <li>Disciplined, coachable habits for ages 6–15</li>
-          </ul>
-          <div class="coach-dialog-actions">
-            <a class="btn btn-primary" href="signup.html">Sign Up for Training</a>
-            <a class="btn btn-outline-light" href="mailto:ivan@nxtgenperformance.com?subject=Training%20Inquiry">Email Coach Ivan</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </dialog>
-
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-brand">
@@ -624,7 +543,7 @@
       <nav class="footer-nav" aria-label="Footer">
         <ul>
           <li><a href="#programs">Programs</a></li>
-          <li><a href="#coaches">Coaches</a></li>
+          <li><a href="about.html">About</a></li>
           <li><a href="#pricing">Pricing</a></li>
           <li><a href="#faq">FAQ</a></li>
           <li><a href="#contact">Contact</a></li>

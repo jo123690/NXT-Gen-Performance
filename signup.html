@@ -53,7 +53,7 @@
 
         <ul id="site-menu" class="site-menu" popover="auto">
           <li><a href="index.html#programs">Programs</a></li>
-          <li><a href="index.html#coaches">Coaches</a></li>
+          <li><a href="about.html">About</a></li>
           <li><a href="index.html#pricing">Pricing</a></li>
           <li><a href="index.html#faq">FAQ</a></li>
           <li><a href="index.html#contact">Contact</a></li>
@@ -279,10 +279,6 @@
                 <dt>Rate</dt>
                 <dd id="summary-pack-rate">$22 / session · Save $80</dd>
               </div>
-              <div class="summary-row">
-                <dt>Location</dt>
-                <dd>Clarence, NY</dd>
-              </div>
               <div class="summary-row summary-total">
                 <dt>Total Due</dt>
                 <dd id="summary-pack-total">$220.00</dd>
@@ -290,22 +286,17 @@
             </dl>
 
             <div class="paypal-box">
-              <p class="paypal-heading">Pay Securely with PayPal</p>
-              <p class="paypal-sub">Pay with your PayPal balance, Venmo, or debit/credit card.</p>
+              <p class="paypal-heading" id="payment-heading">Payment method coming soon</p>
+              <p class="paypal-sub" id="payment-sub">
+                Online checkout is launching soon. Submit your registration below and we'll follow up by email.
+              </p>
 
-              <!-- Live PayPal SDK Button Container -->
+              <!-- Live PayPal SDK Button Container (renders automatically once Client ID is set in paypal-config.js) -->
               <div id="paypal-button-container" class="paypal-button-container"></div>
 
-              <!-- Shown automatically until user adds their real PayPal Client ID in paypal-config.js -->
-              <div id="paypal-setup-notice" class="paypal-setup-notice" hidden>
-                <p class="setup-badge">PayPal API Ready · Setup Mode</p>
-                <p>
-                  To enable live PayPal &amp; card checkout, paste your PayPal Client ID into <code>paypal-config.js</code>.
-                </p>
-                <button type="button" id="simulate-checkout-btn" class="btn btn-primary btn-block">
-                  Test Registration Flow ($220.00)
-                </button>
-              </div>
+              <button type="button" id="reserve-spot-btn" class="btn btn-primary btn-block" hidden>
+                Reserve Spot ($220.00)
+              </button>
 
               <p id="checkout-status" class="checkout-status" role="status" aria-live="polite"></p>
             </div>
@@ -356,7 +347,7 @@
       <nav class="footer-nav" aria-label="Footer">
         <ul>
           <li><a href="index.html#programs">Programs</a></li>
-          <li><a href="index.html#coaches">Coaches</a></li>
+          <li><a href="about.html">About</a></li>
           <li><a href="index.html#pricing">Pricing</a></li>
           <li><a href="index.html#faq">FAQ</a></li>
           <li><a href="signup.html">Sign Up</a></li>
