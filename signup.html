@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up &amp; Checkout | NXT Gen Performance — Clarence, NY</title>
+  <meta name="description" content="Register your youth football athlete (ages 6–15) for NXT Gen Performance training sessions or 3-hour specialty camps in Clarence, NY and pay securely with PayPal.">
+  <meta name="theme-color" content="#0B0D10">
+
+  <link rel="canonical" href="https://nxt-genperformance.com/signup.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <link rel="preconnect" href="https://assets.zyrosite.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+  <script src="paypal-config.js" defer></script>
+  <script src="signup.js" defer></script>
+</head>
+<body>
+  <a href="#signup-heading" class="skip-link">Skip to registration form</a>
+
+  <header class="site-header" id="top">
+    <div class="header-inner container">
+      <a class="site-logo" href="index.html" aria-label="NXT Gen Performance — Home">
+        <img
+          src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=320,fit=scale-down/Dqy5GxUSqqWaWDfm/img_6236-1-5KYn3AomlspHtFfz.JPEG"
+          alt="NXT Gen Performance logo"
+          width="148"
+          height="78"
+        >
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg class="menu-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="index.html#programs">Programs</a></li>
+          <li><a href="index.html#coaches">Coaches</a></li>
+          <li><a href="index.html#pricing">Pricing</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li class="nav-cta-item">
+            <a class="btn btn-primary btn-sm" href="signup.html" aria-current="page">
+              Sign Up Now
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="signup-hero" aria-labelledby="signup-heading">
+      <div class="container">
+        <p class="kicker">Clarence, NY &middot; Ages 6–15</p>
+        <h1 id="signup-heading" tabindex="-1">Athlete Sign Up</h1>
+        <p class="hero-lead">
+          Choose your package, enter your athlete's info, and pay with PayPal. Questions? Email <a href="mailto:info@nxtgenperformance.com">info@nxtgenperformance.com</a>.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-subtle signup-section" aria-label="Registration and PayPal checkout">
+      <div class="container">
+        <!-- Registration + Checkout Grid -->
+        <div id="signup-flow" class="signup-grid">
+          <form id="registration-form" class="signup-form-panel" novalidate>
+            <!-- Step 1: Choose Package -->
+            <fieldset class="signup-fieldset">
+              <legend>1. Select Training Package</legend>
+              <div class="pack-options" id="pack-options">
+                <label class="pack-option" for="pack-1-session">
+                  <input type="radio" id="pack-1-session" name="packageId" value="1-session">
+                  <span class="pack-option-content">
+                    <span class="pack-option-top">
+                      <strong>1 Session</strong>
+                      <span class="pack-option-price">$30</span>
+                    </span>
+                    <span class="pack-option-sub">$30 / 1-hr group session · Drop-In</span>
+                  </span>
+                </label>
+
+                <label class="pack-option" for="pack-4-pack">
+                  <input type="radio" id="pack-4-pack" name="packageId" value="4-pack">
+                  <span class="pack-option-content">
+                    <span class="pack-option-top">
+                      <strong>4 Pack</strong>
+                      <span class="pack-option-price">$100</span>
+                    </span>
+                    <span class="pack-option-sub">$25 / session · Save $20 (17% off)</span>
+                  </span>
+                </label>
+
+                <label class="pack-option" for="pack-10-pack">
+                  <input type="radio" id="pack-10-pack" name="packageId" value="10-pack" checked>
+                  <span class="pack-option-content">
+                    <span class="pack-option-top">
+                      <strong>10 Pack <span class="pack-pill">Best Value</span></strong>
+                      <span class="pack-option-price">$220</span>
+                    </span>
+                    <span class="pack-option-sub">$22 / session · Save $80 (27% off)</span>
+                  </span>
+                </label>
+
+                <label class="pack-option" for="pack-specialty-camp">
+                  <input type="radio" id="pack-specialty-camp" name="packageId" value="specialty-camp">
+                  <span class="pack-option-content">
+                    <span class="pack-option-top">
+                      <strong>3-Hour Specialty Camp</strong>
+                      <span class="pack-option-price">$50</span>
+                    </span>
+                    <span class="pack-option-sub">Extended 3-hr camp · Competitive reps</span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <!-- Step 2: Parent / Guardian Info -->
+            <fieldset class="signup-fieldset">
+              <legend>2. Parent / Guardian Information</legend>
+
+              <div class="form-field form-field-light">
+                <label for="reg-parent-name">Parent / Guardian Full Name <span aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="reg-parent-name"
+                  name="parentName"
+                  autocomplete="name"
+                  enterkeyhint="next"
+                  required
+                >
+                <span class="field-error" id="reg-parent-name-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field form-field-light">
+                  <label for="reg-email">Email Address <span aria-hidden="true">*</span></label>
+                  <input
+                    type="email"
+                    id="reg-email"
+                    name="email"
+                    autocomplete="email"
+                    inputmode="email"
+                    autocorrect="off"
+                    autocapitalize="none"
+                    spellcheck="false"
+                    enterkeyhint="next"
+                    required
+                  >
+                  <span class="field-error" id="reg-email-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-field form-field-light">
+                  <label for="reg-phone">Mobile Phone (for schedule texts) <span aria-hidden="true">*</span></label>
+                  <input
+                    type="tel"
+                    id="reg-phone"
+                    name="phone"
+                    autocomplete="tel"
+                    inputmode="tel"
+                    enterkeyhint="next"
+                    required
+                  >
+                  <span class="field-error" id="reg-phone-error" aria-live="polite"></span>
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- Step 3: Athlete Info -->
+            <fieldset class="signup-fieldset">
+              <legend>3. Athlete Details</legend>
+
+              <div class="form-row">
+                <div class="form-field form-field-light">
+                  <label for="reg-athlete-name">Athlete Full Name <span aria-hidden="true">*</span></label>
+                  <input
+                    type="text"
+                    id="reg-athlete-name"
+                    name="athleteName"
+                    enterkeyhint="next"
+                    required
+                  >
+                  <span class="field-error" id="reg-athlete-name-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-field form-field-light">
+                  <label for="reg-athlete-age">Athlete Age (6–15) <span aria-hidden="true">*</span></label>
+                  <input
+                    type="text"
+                    id="reg-athlete-age"
+                    name="athleteAge"
+                    inputmode="numeric"
+                    pattern="([6-9]|1[0-5])"
+                    enterkeyhint="next"
+                    aria-describedby="reg-age-hint"
+                    required
+                  >
+                  <span class="field-hint field-hint-light" id="reg-age-hint">Ages 6 through 15.</span>
+                  <span class="field-error" id="reg-athlete-age-error" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field form-field-light">
+                  <label for="reg-position">Primary Position <span aria-hidden="true">*</span></label>
+                  <select id="reg-position" name="position" required>
+                    <option value="">Select position…</option>
+                    <option value="Quarterback (QB)">Quarterback (QB)</option>
+                    <option value="Wide Receiver (WR)">Wide Receiver (WR)</option>
+                    <option value="Running Back (RB)">Running Back (RB)</option>
+                    <option value="Tight End (TE)">Tight End (TE)</option>
+                    <option value="Offensive / Defensive Line (OL/DL)">Offensive / Defensive Line (OL/DL)</option>
+                    <option value="Linebacker (LB)">Linebacker (LB)</option>
+                    <option value="Defensive Back (DB)">Defensive Back (DB)</option>
+                    <option value="All-Around / New to Football">All-Around / New to Football</option>
+                  </select>
+                  <span class="field-error" id="reg-position-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-field form-field-light">
+                  <label for="reg-experience">Experience Level</label>
+                  <select id="reg-experience" name="experience">
+                    <option value="Beginner (0–1 seasons)">Beginner (0–1 seasons)</option>
+                    <option value="Intermediate (2–4 seasons)" selected>Intermediate (2–4 seasons)</option>
+                    <option value="Advanced / Travel / Varsity Prep">Advanced / Travel / Varsity Prep</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-field form-field-light">
+                <label for="reg-notes">Training Goals or Schedule Notes (Optional)</label>
+                <textarea
+                  id="reg-notes"
+                  name="notes"
+                  rows="3"
+                  enterkeyhint="done"
+                  placeholder="e.g., Working on route running &amp; 40-yard dash speed, preferred days of the week, or medical notes."
+                ></textarea>
+              </div>
+
+              <div class="checkbox-field">
+                <input type="checkbox" id="reg-waiver" name="waiver" required>
+                <label for="reg-waiver">
+                  I am the parent/legal guardian of the athlete listed above and agree to NXT Gen Performance's training guidelines and communication via text/email for session scheduling. <span aria-hidden="true">*</span>
+                </label>
+              </div>
+              <span class="field-error" id="reg-waiver-error" aria-live="polite"></span>
+            </fieldset>
+          </form>
+
+          <!-- Sticky Order Summary & PayPal Payment Panel -->
+          <aside class="checkout-panel" aria-labelledby="summary-heading">
+            <h2 id="summary-heading">Order Summary</h2>
+
+            <dl class="summary-list">
+              <div class="summary-row">
+                <dt>Selected Package</dt>
+                <dd id="summary-pack-name">10 Pack</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Rate</dt>
+                <dd id="summary-pack-rate">$22 / session · Save $80</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Location</dt>
+                <dd>Clarence, NY</dd>
+              </div>
+              <div class="summary-row summary-total">
+                <dt>Total Due</dt>
+                <dd id="summary-pack-total">$220.00</dd>
+              </div>
+            </dl>
+
+            <div class="paypal-box">
+              <p class="paypal-heading">Pay Securely with PayPal</p>
+              <p class="paypal-sub">Pay with your PayPal balance, Venmo, or debit/credit card.</p>
+
+              <!-- Live PayPal SDK Button Container -->
+              <div id="paypal-button-container" class="paypal-button-container"></div>
+
+              <!-- Shown automatically until user adds their real PayPal Client ID in paypal-config.js -->
+              <div id="paypal-setup-notice" class="paypal-setup-notice" hidden>
+                <p class="setup-badge">PayPal API Ready · Setup Mode</p>
+                <p>
+                  To enable live PayPal &amp; card checkout, paste your PayPal Client ID into <code>paypal-config.js</code>.
+                </p>
+                <button type="button" id="simulate-checkout-btn" class="btn btn-primary btn-block">
+                  Test Registration Flow ($220.00)
+                </button>
+              </div>
+
+              <p id="checkout-status" class="checkout-status" role="status" aria-live="polite"></p>
+            </div>
+
+            <div class="checkout-help">
+              <p>Questions before signing up?</p>
+              <a href="mailto:info@nxtgenperformance.com">Email info@nxtgenperformance.com</a>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Confirmation Receipt (shown after successful PayPal capture or test checkout) -->
+        <section id="confirmation-panel" class="confirmation-panel" aria-labelledby="confirm-heading" hidden>
+          <p class="section-eyebrow">Registration Complete</p>
+          <h2 id="confirm-heading" tabindex="-1">Registration Confirmed</h2>
+          <p class="confirmation-lead">
+            Thanks for signing up with NXT Gen Performance. We'll follow up by email with your upcoming Clarence, NY session times and field details.
+          </p>
+
+          <dl class="receipt-grid" id="receipt-details"></dl>
+
+          <div class="confirmation-actions">
+            <a id="confirm-email-link" class="btn btn-primary btn-lg" href="mailto:info@nxtgenperformance.com">
+              Email Confirmation to Coaches
+            </a>
+            <button type="button" id="print-receipt-btn" class="btn btn-outline-dark btn-lg">
+              Print / Save Receipt
+            </button>
+            <a class="btn btn-outline-dark btn-lg" href="index.html">
+              Back to Home
+            </a>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo-link">NXT Gen Performance</a>
+        <p>Youth Football Training &middot; Clarence, NY &middot; Ages 6–15</p>
+        <p class="footer-phone">
+          <a href="mailto:info@nxtgenperformance.com">info@nxtgenperformance.com</a>
+        </p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer">
+        <ul>
+          <li><a href="index.html#programs">Programs</a></li>
+          <li><a href="index.html#coaches">Coaches</a></li>
+          <li><a href="index.html#pricing">Pricing</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+          <li><a href="signup.html">Sign Up</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="copyright-year">2026</span> NXT Gen Performance. All rights reserved.</p>
+      <p>Clarence, New York</p>
+    </div>
+  </footer>
+</body>
+</html>
